@@ -1,0 +1,4 @@
+interface:
+  display_name: BugHunter
+  short_description: Reproduce functional bugs and verify regression fixes
+  default_prompt: Use $bughunter to diagnose functional defects from reproducible evidence and verify focused regression fixes. Respond in my language.
